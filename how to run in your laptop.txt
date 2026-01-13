@@ -2,11 +2,9 @@ ok so here
 Webcam → YOLO Detection → Attendance Logic → SQLite Database → Flask Server → Web Dashboard
 
 process to setup in new laptop -->
-Create venv:
-python -m venv venv
+Create venv: python -m venv venv
 
-Activate venv:
-venv\Scripts\activate
+Activate venv: venv\Scripts\activate
 
 pip install ultralytics opencv-python flask
 
